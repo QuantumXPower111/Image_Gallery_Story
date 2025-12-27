@@ -1,0 +1,9 @@
+# requirements.txt
+# Core library for building the web app interface
+streamlit==1.29.0
+
+# Library for extracting text from PDF files (used to parse stories)
+pypdf2==3.0.1
+
+# Library for image handling (optional, but ensures compatibility with various image formats in Streamlit)
+pillow==10.1.0
